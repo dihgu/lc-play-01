@@ -448,10 +448,6 @@ wordPanel.append($("words"));
 
 $("rotate").innerHTML = "Çevir<small>opt+R</small>";
 
-duration = function() {
-  return Number($("size").value) === 8 ? 150 : 120;
-};
-
 showTime(duration());
 
 document.addEventListener("keydown", event => {
